@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1795416000000,
+    "date": "2026-11-23T06:40:00Z",
+    "mood": "overwhelmed",
+    "text": "Three deadlines next week and I have not started one. It feels like everything is due at once.",
+    "thanks": "a warm dinner after a long day"
+  },
+  {
+    "id": 1795504500000,
+    "date": "2026-11-24T07:15:00Z",
+    "mood": "tired",
+    "text": "Stayed up too late again. I keep telling myself I will rest after this week, but there is always another week.",
+    "thanks": "a long call with a friend"
+  },
+  {
+    "id": 1795572300000,
+    "date": "2026-11-25T02:05:00Z",
+    "mood": "anxious",
+    "text": "Worried about whether I am on track for internships. Wrote it down here instead of scrolling.",
+    "thanks": "the sunset from the rooftop"
+  },
+  {
+    "id": 1795671000000,
+    "date": "2026-11-26T05:30:00Z",
+    "mood": "calm",
+    "text": "Took a break before my work was finished today, and the work still got done.",
+    "thanks": "noodles with friends"
+  }
+]
