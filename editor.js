@@ -102,7 +102,7 @@ editBtn.addEventListener("click", () => {
 // A clean copy of the book, without anything edit mode or the page added.
 function cleanBookHtml() {
   const copy = book.cloneNode(true);
-  copy.querySelectorAll(".add-row, .photo-remove").forEach(n => n.remove());
+  copy.querySelectorAll(".add-row, .photo-remove, .doodle").forEach(n => n.remove());
   copy.querySelectorAll("[contenteditable]").forEach(n => n.removeAttribute("contenteditable"));
   copy.querySelectorAll(".spread").forEach(s => s.classList.remove("active", "turn-next", "turn-prev"));
   copy.querySelectorAll(".photo").forEach(f => {
