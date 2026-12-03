@@ -499,3 +499,19 @@ body.editing .photo:not(.empty) .photo-remove {
 
 #save-status { font-weight: 600; margin-left: 8px; }
 #save-status.bad { background: white; color: var(--clay); padding: 1px 8px; border-radius: 999px; }
+
+/* right pages: a slightly narrower photo so the reflection beside it has room */
+@media (min-width: 761px) {
+  .page.right .photo-row, .page.right .photo-row.wide { grid-template-columns: 36% 1fr; }
+  .page.right .photo.tall img { height: min(36vh, 280px); }
+  .page.right .note { font-size: 0.95rem; }
+  .page.right .butler { font-size: 0.82rem; }
+}
+@media (min-width: 761px) {
+  #physical .page.left .photo img { height: 200px; }
+  #physical .page.right .photo.tall img { height: 260px; }
+}
+@media (min-width: 761px) {
+  #relational .page.right .photo img { height: 180px; }
+  #relational .page.left .photo.tall img { height: 260px; }
+}
