@@ -20,6 +20,7 @@ Each photo slot has a code (the number is the chapter). A file saved here as `<c
 | 7A | Two more | ATM, account numbers blurred (done) |
 | 7B | Two more | mirror photo with friends (done) |
 | 8A | Walk question | feet up on the rooftop at sunset (done) |
+| 10B | Note to myself | friends with a giant polar bear (done) |
 | 10A | Closing page | night out with friends (done) |
 
 Rules from the FAQ: no shirtless or limited-clothing photos, no usernames or social media accounts visible.
